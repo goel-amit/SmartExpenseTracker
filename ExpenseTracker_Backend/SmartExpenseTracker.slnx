@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmartExpenseTracker.API/SmartExpenseTracker.API.csproj" />
+    <Project Path="src/SmartExpenseTracker.Application/SmartExpenseTracker.Application.csproj" />
+    <Project Path="src/SmartExpenseTracker.Domain/SmartExpenseTracker.Domain.csproj" />
+    <Project Path="src/SmartExpenseTracker.Infrastructure/SmartExpenseTracker.Infrastructure.csproj" />
+  </Folder>
+</Solution>
